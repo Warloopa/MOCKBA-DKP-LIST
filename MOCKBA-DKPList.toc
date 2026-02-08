@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: MOCKBA-DKPList
+## Author: Risenmommy
+## Version: 1.0
+## Notes: Version of DKPList by Quakerz with increased functionality and adapted for MOCKBA guild from TurtleWoW server
+
+MOCKBA-DKPList.xml
